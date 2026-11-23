@@ -1,0 +1,8 @@
+{
+  "name": "choir-practice",
+  "version": "0.1.0",
+  "description": "Choir part-practice videos (soprano, alto, tenor, bass, full choir, solo) and a piano MR from an SATB score PDF: OMR with Audiveris, proofreading against the print, a corrected MuseScore master, and rendering.",
+  "author": { "name": "Exotica0122" },
+  "license": "MIT",
+  "keywords": ["choir", "satb", "practice", "musescore", "audiveris", "omr", "music"]
+}

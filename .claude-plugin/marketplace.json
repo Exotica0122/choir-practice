@@ -1,0 +1,7 @@
+{
+  "name": "choir-practice",
+  "owner": { "name": "Exotica0122" },
+  "plugins": [
+    { "name": "choir-practice", "source": "./", "description": "Choir part-practice videos and MR from an SATB score PDF." }
+  ]
+}
